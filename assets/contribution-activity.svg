@@ -79,26 +79,13 @@
               font-size="14"
               font-weight="500"
             >
-              Nov
-            </text>
-
-          
-
-            <text
-              x="96"
-              y="133"
-              fill="#cfcfcf"
-              font-family="Arial, Helvetica, sans-serif"
-              font-size="14"
-              font-weight="500"
-            >
               Dec
             </text>
 
           
 
             <text
-              x="172"
+              x="153"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -111,7 +98,7 @@
           
 
             <text
-              x="267"
+              x="248"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -124,7 +111,7 @@
           
 
             <text
-              x="343"
+              x="324"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -137,7 +124,7 @@
           
 
             <text
-              x="419"
+              x="400"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -150,7 +137,7 @@
           
 
             <text
-              x="495"
+              x="476"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -163,7 +150,7 @@
           
 
             <text
-              x="590"
+              x="571"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -176,7 +163,7 @@
           
 
             <text
-              x="666"
+              x="647"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -189,7 +176,7 @@
           
 
             <text
-              x="742"
+              x="723"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -202,7 +189,7 @@
           
 
             <text
-              x="837"
+              x="818"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -215,7 +202,7 @@
           
 
             <text
-              x="913"
+              x="894"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -228,7 +215,7 @@
           
 
             <text
-              x="1008"
+              x="989"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -241,7 +228,7 @@
           
 
             <text
-              x="1084"
+              x="1065"
               y="133"
               fill="#cfcfcf"
               font-family="Arial, Helvetica, sans-serif"
@@ -551,97 +538,6 @@
             width="15"
             height="15"
             rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="264"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="153"
-            y="245"
-            width="15"
-            height="15"
-            rx="2"
             fill="#e9d5ff"
             stroke="#ffffff"
             stroke-width="1"
@@ -650,6 +546,97 @@
         
 
           <rect
+            x="153"
+            y="264"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="150"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="188"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="207"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="226"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="153"
+            y="245"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
             x="172"
             y="264"
             width="15"
@@ -668,7 +655,7 @@
             width="15"
             height="15"
             rx="2"
-            fill="#000000"
+            fill="#9333ea"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -720,7 +707,7 @@
             width="15"
             height="15"
             rx="2"
-            fill="#000000"
+            fill="#9333ea"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -759,7 +746,7 @@
             width="15"
             height="15"
             rx="2"
-            fill="#9333ea"
+            fill="#000000"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -807,97 +794,6 @@
 
           <rect
             x="191"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#9333ea"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="191"
-            y="245"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
-            y="264"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="210"
             y="226"
             width="15"
             height="15"
@@ -910,7 +806,7 @@
         
 
           <rect
-            x="210"
+            x="191"
             y="245"
             width="15"
             height="15"
@@ -923,7 +819,7 @@
         
 
           <rect
-            x="229"
+            x="210"
             y="264"
             width="15"
             height="15"
@@ -936,7 +832,7 @@
         
 
           <rect
-            x="229"
+            x="210"
             y="150"
             width="15"
             height="15"
@@ -949,7 +845,7 @@
         
 
           <rect
-            x="229"
+            x="210"
             y="169"
             width="15"
             height="15"
@@ -962,12 +858,103 @@
         
 
           <rect
-            x="229"
+            x="210"
             y="188"
             width="15"
             height="15"
             rx="2"
             fill="#e9d5ff"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="210"
+            y="207"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="210"
+            y="226"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="210"
+            y="245"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#e9d5ff"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="229"
+            y="264"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="229"
+            y="150"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="229"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="229"
+            y="188"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -1006,7 +993,7 @@
             width="15"
             height="15"
             rx="2"
-            fill="#e9d5ff"
+            fill="#000000"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -1071,97 +1058,6 @@
             width="15"
             height="15"
             rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="248"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="248"
-            y="245"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="267"
-            y="264"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="267"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="267"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="267"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="267"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
             fill="#e9d5ff"
             stroke="#ffffff"
             stroke-width="1"
@@ -1170,7 +1066,7 @@
         
 
           <rect
-            x="267"
+            x="248"
             y="226"
             width="15"
             height="15"
@@ -1183,6 +1079,97 @@
         
 
           <rect
+            x="248"
+            y="245"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="264"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="150"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="188"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="207"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="267"
+            y="226"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
             x="267"
             y="245"
             width="15"
@@ -1929,97 +1916,6 @@
             width="15"
             height="15"
             rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="438"
-            y="245"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="457"
-            y="264"
-            width="15"
-            height="15"
-            rx="2"
             fill="#e9d5ff"
             stroke="#ffffff"
             stroke-width="1"
@@ -2028,7 +1924,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="150"
             width="15"
             height="15"
@@ -2041,7 +1937,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="169"
             width="15"
             height="15"
@@ -2054,7 +1950,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="188"
             width="15"
             height="15"
@@ -2067,7 +1963,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="207"
             width="15"
             height="15"
@@ -2080,7 +1976,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="226"
             width="15"
             height="15"
@@ -2093,7 +1989,7 @@
         
 
           <rect
-            x="457"
+            x="438"
             y="245"
             width="15"
             height="15"
@@ -2106,7 +2002,7 @@
         
 
           <rect
-            x="476"
+            x="457"
             y="264"
             width="15"
             height="15"
@@ -2119,7 +2015,7 @@
         
 
           <rect
-            x="476"
+            x="457"
             y="150"
             width="15"
             height="15"
@@ -2132,6 +2028,97 @@
         
 
           <rect
+            x="457"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="457"
+            y="188"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="457"
+            y="207"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="457"
+            y="226"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="457"
+            y="245"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="476"
+            y="264"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="476"
+            y="150"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
             x="476"
             y="169"
             width="15"
@@ -3771,97 +3758,6 @@
 
           <rect
             x="818"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="818"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="818"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="818"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="818"
-            y="245"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="837"
-            y="264"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="837"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="837"
             y="169"
             width="15"
             height="15"
@@ -3874,7 +3770,7 @@
         
 
           <rect
-            x="837"
+            x="818"
             y="188"
             width="15"
             height="15"
@@ -3887,7 +3783,7 @@
         
 
           <rect
-            x="837"
+            x="818"
             y="207"
             width="15"
             height="15"
@@ -3900,7 +3796,7 @@
         
 
           <rect
-            x="837"
+            x="818"
             y="226"
             width="15"
             height="15"
@@ -3913,7 +3809,7 @@
         
 
           <rect
-            x="837"
+            x="818"
             y="245"
             width="15"
             height="15"
@@ -3926,7 +3822,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="264"
             width="15"
             height="15"
@@ -3939,7 +3835,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="150"
             width="15"
             height="15"
@@ -3952,7 +3848,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="169"
             width="15"
             height="15"
@@ -3965,7 +3861,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="188"
             width="15"
             height="15"
@@ -3978,7 +3874,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="207"
             width="15"
             height="15"
@@ -3991,7 +3887,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="226"
             width="15"
             height="15"
@@ -4004,7 +3900,7 @@
         
 
           <rect
-            x="856"
+            x="837"
             y="245"
             width="15"
             height="15"
@@ -4017,7 +3913,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="264"
             width="15"
             height="15"
@@ -4030,7 +3926,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="150"
             width="15"
             height="15"
@@ -4043,7 +3939,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="169"
             width="15"
             height="15"
@@ -4056,7 +3952,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="188"
             width="15"
             height="15"
@@ -4069,7 +3965,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="207"
             width="15"
             height="15"
@@ -4082,7 +3978,7 @@
         
 
           <rect
-            x="875"
+            x="856"
             y="226"
             width="15"
             height="15"
@@ -4095,6 +3991,97 @@
         
 
           <rect
+            x="856"
+            y="245"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="264"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#e9d5ff"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="150"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#e9d5ff"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="188"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="207"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="875"
+            y="226"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
             x="875"
             y="245"
             width="15"
@@ -4113,7 +4100,7 @@
             width="15"
             height="15"
             rx="2"
-            fill="#e9d5ff"
+            fill="#000000"
             stroke="#ffffff"
             stroke-width="1"
           />
@@ -4123,19 +4110,6 @@
           <rect
             x="894"
             y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#e9d5ff"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="894"
-            y="169"
             width="15"
             height="15"
             rx="2"
@@ -4148,6 +4122,19 @@
 
           <rect
             x="894"
+            y="169"
+            width="15"
+            height="15"
+            rx="2"
+            fill="#000000"
+            stroke="#ffffff"
+            stroke-width="1"
+          />
+
+        
+
+          <rect
+            x="894"
             y="188"
             width="15"
             height="15"
@@ -5020,84 +5007,6 @@
           <rect
             x="1084"
             y="264"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="150"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="169"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="188"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="207"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="226"
-            width="15"
-            height="15"
-            rx="2"
-            fill="#000000"
-            stroke="#ffffff"
-            stroke-width="1"
-          />
-
-        
-
-          <rect
-            x="1084"
-            y="245"
             width="15"
             height="15"
             rx="2"
